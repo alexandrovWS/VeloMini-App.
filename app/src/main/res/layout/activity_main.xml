@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical">
+
+    <!-- Barra de estado: hora, GPS, sensores, batería -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="26dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp">
+
+        <TextView
+            android:id="@+id/tvClock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <TextView android:id="@+id/chipGps" style="@style/Chip" android:text="GPS" />
+        <TextView android:id="@+id/chipHr" style="@style/Chip" android:text="FC" />
+        <TextView android:id="@+id/chipCad" style="@style/Chip" android:text="CAD" />
+        <TextView android:id="@+id/chipPwr" style="@style/Chip" android:text="PWR" />
+        <TextView android:id="@+id/chipSpd" style="@style/Chip" android:text="VEL" />
+        <TextView android:id="@+id/tvBattery" style="@style/Chip" android:textColor="@color/text" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvState"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="1dp"
+        android:paddingBottom="1dp"
+        android:textColor="#000000"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <!-- Paso actual del entrenamiento guiado: zona objetivo y cuenta regresiva -->
+    <TextView
+        android:id="@+id/tvWorkout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:maxLines="1"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/pager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <!-- Aviso del coach (hidratación, zonas, ruta…): aparece unos segundos encima de los datos -->
+        <TextView
+            android:id="@+id/tvAlert"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top"
+            android:layout_margin="6dp"
+            android:elevation="6dp"
+            android:gravity="center"
+            android:padding="14dp"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+    </FrameLayout>
+
+
+    <!-- Canción del teléfono principal: línea discreta, solo visible cuando hay música -->
+    <TextView
+        android:id="@+id/tvSong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="1"
+        android:paddingStart="8dp"
+        android:paddingTop="2dp"
+        android:paddingEnd="8dp"
+        android:textColor="@color/text_dim"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+    <!-- Indicador de página: toca la mitad izquierda/derecha para cambiar (sirve también en el mapa) -->
+
+    <TextView
+        android:id="@+id/tvDots"
+        android:layout_width="match_parent"
+        android:layout_height="34dp"
+        android:gravity="center"
+        android:textColor="@color/text_dim"
+        android:textSize="15sp" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:orientation="horizontal"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp"
+        android:paddingBottom="4dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnHome"
+            style="@style/IconBarButton"
+            android:contentDescription="Inicio"
+            app:icon="@drawable/ic_home" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLap"
+
+            style="@style/IconBarButton"
+            android:contentDescription="Vuelta"
+            app:icon="@drawable/ic_flag" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnStart"
+            style="@style/BarButton"
+            android:layout_weight="2"
+            android:text="Iniciar"
+            app:icon="@drawable/ic_play"
+            app:iconPadding="2dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnStop"
+            style="@style/IconBarButton"
+            android:contentDescription="Terminar"
+            app:icon="@drawable/ic_stop" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBell"
+            style="@style/IconBarButton"
+            android:contentDescription="Campana"
+            app:icon="@drawable/ic_bell" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMenu"
+            style="@style/IconBarButton"
+            android:layout_weight="0.8"
+            android:contentDescription="Menú"
+            app:icon="@drawable/ic_more" />
+
+    </LinearLayout>
+</LinearLayout>

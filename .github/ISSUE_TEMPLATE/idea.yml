@@ -1,0 +1,22 @@
+name: 💡 Proponer una idea
+description: Una función nueva, un sensor, una pantalla o algo para el coach
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Qué te gustaría?
+      description: Cuéntalo como ciclista. ¿Qué problema resuelve en la bici?
+    validations:
+      required: true
+  - type: textarea
+    id: como
+    attributes:
+      label: ¿Cómo te imaginas que funcione?
+  - type: checkboxes
+    id: ayuda
+    attributes:
+      label: ¿Te animas a ayudar?
+      options:
+        - label: Puedo programarlo o ayudar a programarlo
+        - label: Puedo probarlo en la bici

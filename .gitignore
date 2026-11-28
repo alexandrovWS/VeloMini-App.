@@ -1,0 +1,24 @@
+# Gradle / Android Studio
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+captures/
+
+# APKs compilados (pueden llevar credenciales dentro: se publican aparte, sin ellas)
+*.apk
+*.aab
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
+ios/MacPrueba/build/
+
+# macOS
+.DS_Store
+
+# Diseño de hardware: no se publica
+hardware/

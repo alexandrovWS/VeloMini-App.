@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <!-- Quita el permiso sensible que hace que Play Protect bloquee la instalación -->
+        <service android:name="mx.velomini.music.MediaListenerService" tools:node="remove" />
+    </application>
+</manifest>

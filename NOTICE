@@ -1,0 +1,41 @@
+VeloMini
+Copyright 2026 ARCAY LABS y los autores de VeloMini
+
+Este producto se distribuye bajo la Licencia Apache, versión 2.0 (ver LICENSE),
+con excepción de los componentes de terceros listados abajo, que conservan su
+propia licencia.
+
+-------------------------------------------------------------------------------
+Componentes de terceros
+-------------------------------------------------------------------------------
+
+ANT+ Android Plugin Library 3.9.0 (app/libs/antpluginlib_3-9-0.aar)
+  Copyright (c) Garmin Canada, Inc. 2019. All rights reserved.
+  Distribuida sin cambios bajo la ANT+ Shared Source License
+  (www.thisisant.com/swlicenses). NO está cubierta por la Licencia Apache 2.0.
+  Texto completo de la licencia en THIRD_PARTY_NOTICES.txt y en app/libs/README.md.
+  Fuente: https://github.com/ant-wireless/ANT-Android-SDKs
+
+osmdroid 6.1.18 - Apache License 2.0
+  https://github.com/osmdroid/osmdroid
+
+Mapsforge 0.20 - GNU Lesser General Public License 3.0
+  https://github.com/mapsforge/mapsforge
+  Se usa como dependencia sin modificar (descargada de Maven Central).
+
+AndroidX, Material Components for Android, Kotlin, kotlinx.coroutines,
+Google Play services Location - Apache License 2.0 / Android Software
+Development Kit License, según corresponda. Se descargan como dependencias.
+
+Datos de mapas: © colaboradores de OpenStreetMap, Open Database License (ODbL)
+  https://www.openstreetmap.org/copyright
+
+-------------------------------------------------------------------------------
+Marcas
+-------------------------------------------------------------------------------
+
+Garmin, ANT+, Strava, Apple, iPhone, Wahoo, Hammerhead, Karoo, Magene,
+TrainingPeaks, Android, Google y Bluetooth son marcas de sus respectivos dueños.
+VeloMini es un proyecto independiente y no está afiliado, patrocinado ni
+aprobado por ninguno de ellos. La Licencia Apache 2.0 no otorga permiso para
+usar esas marcas (sección 6 de la licencia).

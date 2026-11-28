@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>mx.velomini.prueba-mac</string>
+	<key>CFBundleName</key>
+	<string>VeloMini Prueba</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Probar el enlace con el ciclocomputador VeloMini.</string>
+</dict>
+</plist>

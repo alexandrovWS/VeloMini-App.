@@ -1,0 +1,37 @@
+<resources>
+    <string-array name="theme_names">
+        <item>Oscuro (ahorra vista de noche)</item>
+        <item>Claro (mejor a pleno sol)</item>
+    </string-array>
+    <string-array name="theme_values">
+        <item>dark</item>
+        <item>light</item>
+    </string-array>
+    <string-array name="accent_names">
+        <item>Naranja</item>
+        <item>Azul</item>
+        <item>Verde</item>
+        <item>Rojo</item>
+        <item>Amarillo</item>
+        <item>Morado</item>
+    </string-array>
+    <string-array name="accent_values">
+        <item>#FF6D00</item>
+        <item>#2979FF</item>
+        <item>#00C853</item>
+        <item>#E53935</item>
+        <item>#FFC400</item>
+        <item>#AA00FF</item>
+    </string-array>
+    <string-array name="autopause_names">
+        <item>Rápida (3 s detenido)</item>
+        <item>Normal (6 s detenido)</item>
+        <item>Lenta (10 s detenido)</item>
+    </string-array>
+    <string-array name="autopause_values">
+        <item>3</item>
+        <item>6</item>
+        <item>10</item>
+    </string-array>
+</resources>
+

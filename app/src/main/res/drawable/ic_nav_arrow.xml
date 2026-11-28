@@ -1,0 +1,5 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="30dp" android:height="30dp" android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Flecha de dirección estilo navegador: azul con borde blanco, apunta hacia arriba (norte) -->
+    <path android:fillColor="#2979FF" android:strokeColor="#FFFFFF" android:strokeWidth="1.6" android:strokeLineJoin="round"
+        android:pathData="M12,2.5L19.5,20.5L12,16.8L4.5,20.5Z" />
+</vector>

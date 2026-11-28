@@ -1,0 +1,12 @@
+<resources>
+    <color name="bg">#000000</color>
+    <color name="field_bg">#141414</color>
+    <color name="text">#FFFFFF</color>
+    <color name="text_dim">#9E9E9E</color>
+    <color name="accent">#FF6D00</color>
+    <color name="live">#4CAF50</color>
+    <color name="dead">#5A5A5A</color>
+    <color name="rec">#E53935</color>
+    <color name="pause">#FFB300</color>
+    <color name="ic_launcher_bg">#111111</color>
+</resources>

@@ -1,0 +1,35 @@
+name: 📱 Lo probé en mi teléfono
+description: Cuéntanos en qué equipo usas VeloMini (sirve para la lista de teléfonos recomendados)
+labels: ["teléfono probado"]
+body:
+  - type: input
+    id: modelo
+    attributes:
+      label: Modelo y versión de Android
+      placeholder: "Ej. Samsung Galaxy S9, Android 10"
+    validations:
+      required: true
+  - type: dropdown
+    id: resultado
+    attributes:
+      label: ¿Qué tal funciona?
+      options: ["Excelente", "Bien, con detalles", "Mal"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: funciona
+    attributes:
+      label: ¿Qué probaste y funcionó?
+      options:
+        - label: GPS
+        - label: Sensores Bluetooth
+        - label: Sensores ANT+
+        - label: Mapas sin conexión
+        - label: Control de música
+        - label: Enlace con iPhone
+        - label: Subida a Strava
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas
+      description: Batería en una salida, visibilidad al sol, cómo lo montaste en la bici...

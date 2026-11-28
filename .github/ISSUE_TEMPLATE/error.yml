@@ -1,0 +1,37 @@
+name: 🐞 Reportar un error
+description: Algo no funciona como debería
+labels: ["error"]
+body:
+  - type: markdown
+    attributes:
+      value: "¡Gracias por avisar! Entre más detalles, más rápido se arregla."
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó?
+      description: Qué hiciste, qué esperabas y qué pasó en realidad.
+    validations:
+      required: true
+  - type: input
+    id: telefono
+    attributes:
+      label: Teléfono y versión de Android
+      placeholder: "Ej. I15 mini, Android 10"
+    validations:
+      required: true
+  - type: dropdown
+    id: version
+    attributes:
+      label: Versión de VeloMini
+      options: ["ligero", "completo", "compilada por mí"]
+  - type: input
+    id: sensores
+    attributes:
+      label: Sensores conectados
+      placeholder: "Ej. pulsómetro BLE, potenciómetro ANT+ con memoria USB"
+  - type: textarea
+    id: reporte
+    attributes:
+      label: Reporte de error
+      description: Si la app se cerró, al volver a abrirla te ofrece el reporte. Pégalo aquí.
+      render: text

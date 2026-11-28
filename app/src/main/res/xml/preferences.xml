@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory app:title="Apariencia">
+        <ListPreference app:key="theme" app:title="Tema" app:defaultValue="dark"
+            app:entries="@array/theme_names" app:entryValues="@array/theme_values" app:useSimpleSummaryProvider="true" />
+        <ListPreference app:key="accent" app:title="Color de acento" app:defaultValue="#FF6D00"
+            app:entries="@array/accent_names" app:entryValues="@array/accent_values" app:useSimpleSummaryProvider="true" />
+        <SwitchPreferenceCompat app:key="zone_colors" app:title="Colores de zona" app:summary="Franja de color en FC y potencia" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="show_map" app:title="Mostrar pantalla de mapa" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="show_music" app:title="Mostrar pantalla de música" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="dark_map" app:title="Mapa oscuro" app:defaultValue="false" />
+        <SwitchPreferenceCompat app:key="phone_gps" app:title="Usar el GPS de mi iPhone" app:summary="Con la app VeloMini para iPhone: su GPS es mucho más preciso y el de aquí se apaga (ahorra batería)." app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="snap_road" app:title="Pegar al camino" app:summary="Ajusta tu posición a la calle del mapa sin conexión: giros sobre la calle correcta y recorrido limpio en Strava." app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="auto_map" app:title="Mapa de mi zona automático"
+ app:summary="Con Wi-Fi descarga solo el mapa de donde estás, para rodar sin señal" app:defaultValue="true" />
+        <Preference app:key="offline_maps" app:title="Mapas sin conexión" app:summary="Ver, descargar o borrar mapas" />
+
+
+        <Preference app:key="home_launcher" app:title="Usar VeloMini como inicio del teléfono" app:summary="El teléfono arranca directo en el ciclocomputador" />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="Alertas y coach">
+        <SwitchPreferenceCompat app:key="alert_drink" app:title="💧 Recordar hidratarme" app:defaultValue="true" />
+        <EditTextPreference app:key="drink_min" app:title="Cada cuántos minutos (agua)" app:defaultValue="20" app:useSimpleSummaryProvider="true" app:dependency="alert_drink" />
+        <SwitchPreferenceCompat app:key="alert_eat" app:title="🍌 Recordar comer" app:defaultValue="true" />
+        <EditTextPreference app:key="eat_min" app:title="Cada cuántos minutos (comida)" app:defaultValue="45" app:useSimpleSummaryProvider="true" app:dependency="alert_eat" />
+        <SwitchPreferenceCompat app:key="alert_maxzone" app:title="❤️ Pitar en zona máxima" app:summary="FC en Z5 o potencia en Z7" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="alert_workout" app:title="🎯 Guía del entrenamiento" app:summary="Pita si te pasas o te quedas abajo de la zona del paso" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="alert_route" app:title="🗺️ Avisar si me salgo de la ruta" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="alert_vibrate" app:title="Vibrar con las alertas" app:defaultValue="true" />
+        <Preference app:key="alert_sounds" app:title="Escuchar los sonidos" app:summary="Cada alerta tiene su sonido para reconocerla sin mirar" />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="Música">
+
+        <SwitchPreferenceCompat app:key="music_remote" app:title="Controlar la música de mi teléfono" app:summary="Por Bluetooth, sin internet. Vincula este equipo desde tu teléfono." app:defaultValue="false" />
+        <SwitchPreferenceCompat app:key="song_bar" app:title="Mostrar la canción al rodar" app:summary="Una línea pequeña abajo, solo cuando hay música" app:defaultValue="true" />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="Pantallas de datos">
+
+        <Preference app:key="pages_help" app:title="¿Cómo edito las pantallas?" app:summary="En Rodar: menú ⋮ › Campos de esta pantalla / Añadir / Eliminar. Mantén presionado un campo para cambiar el dato." />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="Strava">
+        <Preference app:key="strava_link" app:title="Enlazar con Strava" app:summary="Inicia sesión en Strava y autoriza a VeloMini" />
+        <SwitchPreferenceCompat app:key="strava_auto" app:title="Subir automáticamente al terminar" app:defaultValue="true" />
+        <!-- Solo si el APK se compiló sin credenciales integradas (modo desarrollador) -->
+        <EditTextPreference app:key="strava_client_id" app:title="Client ID (avanzado)" app:useSimpleSummaryProvider="true" />
+        <EditTextPreference app:key="strava_client_secret" app:title="Client Secret (avanzado)" app:summary="Se guarda solo en este teléfono" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Ciclista">
+        <EditTextPreference app:key="ftp" app:title="FTP (W)" app:defaultValue="200" app:useSimpleSummaryProvider="true" />
+        <EditTextPreference app:key="max_hr" app:title="FC máxima (ppm)" app:defaultValue="190" app:useSimpleSummaryProvider="true" />
+        <EditTextPreference app:key="hr_zones" app:title="Mis zonas de FC (límites en ppm)" app:summary="Escribe el tope de cada zona separado por comas. 4 números = Z1-Z5; 6 números = Z1-Z4 + Z5a, Z5b, Z5c (TrainingPeaks). Vacío = por % de FC máx." />
+
+        <EditTextPreference app:key="weight" app:title="Peso (kg)" app:defaultValue="70" app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="Bicicleta">
+        <EditTextPreference app:key="wheel_mm" app:title="Circunferencia de rueda (mm)" app:defaultValue="2105" app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="Grabación y controles">
+
+        <SwitchPreferenceCompat app:key="auto_dim" app:title="🔋 Atenuar pantalla al rodar" app:summary="Tras 20 s sin tocarla; se ilumina con cada aviso o al tocarla. Ahorra mucha batería." app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="autopause" app:title="Auto-pausa" app:summary="Pausa al detenerte (nunca por falta de señal GPS)" app:defaultValue="true" />
+        <ListPreference app:key="autopause_delay" app:title="Cuándo auto-pausar" app:defaultValue="6" app:dependency="autopause"
+            app:entries="@array/autopause_names" app:entryValues="@array/autopause_values" app:useSimpleSummaryProvider="true" />
+
+
+
+        <SwitchPreferenceCompat app:key="volume_keys" app:title="Botones de volumen cambian pantalla" app:summary="Útil con guantes o lluvia" app:defaultValue="true" />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="Acerca de">
+        <Preference app:key="licenses" app:title="Licencias de terceros" app:summary="ANT+ (Garmin), osmdroid, OpenStreetMap" />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="Pruebas">
+
+        <SwitchPreferenceCompat app:key="demo" app:title="Modo demo" app:summary="Simula sensores y GPS para probar sin bici" app:defaultValue="false" />
+    </PreferenceCategory>
+</PreferenceScreen>
