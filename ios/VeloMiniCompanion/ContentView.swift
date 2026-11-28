@@ -39,6 +39,12 @@ struct ContentView: View {
                     Label("Mandar entrenamientos al ciclo", systemImage: "figure.outdoor.cycle")
                 }
                 .foregroundStyle(.secondary)
+
+                Section {
+                } footer: {
+                    Text("Designed by ARCAY LABS · software libre (Apache 2.0)")
+                        .frame(maxWidth: .infinity)
+                }
             }
             .navigationTitle("VeloMini")
         }

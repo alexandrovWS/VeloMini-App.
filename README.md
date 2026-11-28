@@ -244,8 +244,8 @@ de garantía de la licencia).
 
 <p align="center">
   <img src="docs/assets/logo.svg" alt="" width="56"><br>
-  <b>VeloMini</b> es un proyecto de <a href="https://github.com/alexandrovWS"><b>ARCAY LABS</b></a>,<br>
-  abierto para que la comunidad lo lleve más lejos. 🇲🇽
+  <b>Designed by <a href="https://github.com/alexandrovWS">ARCAY LABS</a></b><br>
+  <sub>Abierto para que la comunidad lo lleve más lejos. 🇲🇽</sub>
 </p>
 
 ### In English, briefly

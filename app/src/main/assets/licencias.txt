@@ -1,3 +1,6 @@
+VeloMini · Designed by ARCAY LABS · Apache License 2.0
+https://github.com/alexandrovWS/velomini
+
 VeloMini usa software de terceros:
 
 === ANT+ Android Plugin Library 3.9.0 (Garmin Canada / Dynastream) ===
