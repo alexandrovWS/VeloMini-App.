@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/alexandrovWS/velomini/actions/workflows/android.yml"><img alt="Compilación" src="https://github.com/alexandrovWS/velomini/actions/workflows/android.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="Licencia Apache 2.0" src="https://img.shields.io/badge/licencia-Apache%202.0-FF6D00?style=flat-square"></a>
   <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-1.9-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
