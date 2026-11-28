@@ -3,8 +3,9 @@
 # Ruta a tu Android SDK (Android Studio la llena solo)
 sdk.dir=/ruta/a/Android/sdk
 
-# Opcional: credenciales de TU app de Strava (https://www.strava.com/settings/api)
-# Quedan dentro del APK: no compartas un APK compilado con ellas.
-# Si las dejas vacías, cada quien las escribe en el teléfono: Ajustes > Strava > avanzado.
+# Strava (opcional): crea TU app gratis en https://www.strava.com/settings/api
+# ↓↓ PEGA AQUÍ LOS TUYOS, justo después del "=" (sin espacios ni comillas) ↓↓
+# Si los dejas vacíos, cada quien los escribe en el teléfono: Ajustes > Strava > avanzado.
+# Ojo: quedan dentro del APK, así que no compartas un APK compilado con ellos.
 strava.clientId=
 strava.clientSecret=
