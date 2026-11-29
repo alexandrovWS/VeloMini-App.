@@ -40,3 +40,9 @@ TrainingPeaks, Android, Google y Bluetooth son marcas de sus respectivos dueños
 VeloMini es un proyecto independiente y no está afiliado, patrocinado ni
 aprobado por ninguno de ellos. La Licencia Apache 2.0 no otorga permiso para
 usar esas marcas (sección 6 de la licencia).
+
+El nombre ARCAY LABS y su logotipo (docs/assets/arcay-labs*.png,
+app/src/main/res/drawable/ic_arcay.xml y
+ios/VeloMiniCompanion/Assets.xcassets/ArcayLogo.imageset) son marcas de
+ARCAY LABS y no se licencian bajo Apache 2.0. Quien distribuya una versión
+modificada debe quitarlos o pedir permiso a ARCAY LABS.

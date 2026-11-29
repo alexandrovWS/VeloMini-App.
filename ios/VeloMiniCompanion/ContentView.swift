@@ -42,8 +42,15 @@ struct ContentView: View {
 
                 Section {
                 } footer: {
-                    Text("Designed by ARCAY LABS · software libre (Apache 2.0)")
-                        .frame(maxWidth: .infinity)
+                    VStack(spacing: 6) {
+                        Image("ArcayLogo")
+                            .resizable()
+                            .scaledToFit()
+                            .frame(height: 28)
+                        Text("Designed by ARCAY LABS · software libre (Apache 2.0)")
+                    }
+                    .frame(maxWidth: .infinity)
+                    .padding(.top, 8)
                 }
             }
             .navigationTitle("VeloMini")

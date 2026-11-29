@@ -236,6 +236,10 @@ independiente: **no está afiliado, patrocinado ni aprobado** por ninguna de esa
 mencionan solo para describir compatibilidad. VeloMini no usa sus logotipos ni dice tener
 certificaciones (por ejemplo, no es un producto "ANT+ Certified").
 
+El nombre **ARCAY LABS** y su logotipo son marcas de ARCAY LABS y **no** están cubiertos por la
+licencia Apache 2.0. Puedes hacer forks y versiones propias de VeloMini, pero no presentarlas como
+hechas o respaldadas por ARCAY LABS ni usar su logo en ellas.
+
 **Seguridad.** VeloMini es un prototipo experimental, no un dispositivo médico. No mires la
 pantalla cuando necesites atención en el camino, y úsalo bajo tu propio riesgo (ver la sección
 de garantía de la licencia).
@@ -243,7 +247,12 @@ de garantía de la licencia).
 ---
 
 <p align="center">
-  <img src="docs/assets/logo.svg" alt="" width="56"><br>
+  <a href="https://github.com/alexandrovWS">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/arcay-labs-blanco.png">
+      <img src="docs/assets/arcay-labs.png" alt="ARCAY LABS" width="200">
+    </picture>
+  </a><br>
   <b>Designed by <a href="https://github.com/alexandrovWS">ARCAY LABS</a></b><br>
   <sub>Abierto para que la comunidad lo lleve más lejos. 🇲🇽</sub>
 </p>

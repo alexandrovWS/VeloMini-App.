@@ -68,7 +68,7 @@
         <SwitchPreferenceCompat app:key="volume_keys" app:title="Botones de volumen cambian pantalla" app:summary="Útil con guantes o lluvia" app:defaultValue="true" />
     </PreferenceCategory>
     <PreferenceCategory app:title="Acerca de">
-        <Preference app:key="about" app:title="Designed by ARCAY LABS" app:summary="Software libre · Apache 2.0 · toca para ver el código" />
+        <Preference app:key="about" app:icon="@drawable/ic_arcay" app:title="Designed by ARCAY LABS" app:summary="Software libre · Apache 2.0 · toca para ver el código" />
         <Preference app:key="licenses" app:title="Licencias de terceros" app:summary="ANT+ (Garmin), osmdroid, OpenStreetMap" />
     </PreferenceCategory>
     <PreferenceCategory app:title="Pruebas">
