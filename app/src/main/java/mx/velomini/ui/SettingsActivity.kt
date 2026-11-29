@@ -95,7 +95,7 @@ class SettingsActivity : AppCompatActivity() {
                 summary = "VeloMini ${mx.velomini.BuildConfig.VERSION_NAME} · software libre (Apache 2.0) · toca para ver el código"
                 setOnPreferenceClickListener {
                     runCatching {
-                        startActivity(Intent(Intent.ACTION_VIEW, android.net.Uri.parse("https://github.com/alexandrovWS/velomini")))
+                        startActivity(Intent(Intent.ACTION_VIEW, android.net.Uri.parse("https://github.com/alexandrovWS/VeloMini-App./")))
                     }
                     true
                 }

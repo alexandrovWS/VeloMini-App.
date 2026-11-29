@@ -1,5 +1,5 @@
 VeloMini · Designed by ARCAY LABS · Apache License 2.0
-https://github.com/alexandrovWS/velomini
+https://github.com/alexandrovWS/VeloMini-App./
 
 VeloMini usa software de terceros:
 
